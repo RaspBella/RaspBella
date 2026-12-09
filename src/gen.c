@@ -30,17 +30,14 @@ int main(void) {
     "<link rel=\"manifest\" href=\"/favicon/site.webmanifest\">"
     "</head>"
     "<body>"
-    "<ul class=\"nav\">"
+    "<ul class=\"sidenav\">"
     "<li><a href=\"/\">home</a></li>"
     "<li><a class=\"active\" href=\"/RaspBella\">about</a></li>"
-    "<li><a href=\"/cubing\">cubing</a></li>"
-    "<li><a href=\"/linux\">linux</a></li>"
-    "<li><a href=\"/media\">media</a></li>"
-    "<li><a href=\"/trans\">transportation</a></li>"
-    "<li><a href=\"/blog\">blog</a></li>"
+    "<li><a href=\"/cubing\">cubing site</a></li>"
+    "<li><a href=\"/trans\">transport site</a></li>"
+    "<li><a href=\"/blog\">blog site</a></li>"
     "</ul>"
-    "<div id=\"me\">"
-    "<h2>Me</h2>"
+    "<div class=\"content\">"
     "<p>Hi my name is %s",
     me.name
   );
