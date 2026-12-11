@@ -11,11 +11,8 @@ default: docs/index.html README.md
 README.md: src/bella.c
 	printf '# $<:\n```c\n%s\n```\nREADME.md inspired by [Voklen](https://github.com/Voklen)' "$$(cat $<)" > $@
 
-docs/index.html: $(bin) docs
+docs/index.html: $(bin)
 	./$<
-
-docs:
-	mkdir -p docs
 
 $(bin): $(obj)
 	$(CC) $(CFLAGS) $^ -o $@
@@ -24,4 +21,4 @@ $(bin): $(obj)
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
-	rm -rf $(bin) $(obj) docs README.md
+	rm -rf $(bin) $(obj) docs/index.html README.md
