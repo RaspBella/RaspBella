@@ -33,7 +33,6 @@ int main(void) {
     "<ul class=\"sidenav\">"
     "<li><a href=\"/\">home</a></li>"
     "<li><a class=\"active\" href=\"/RaspBella\">about</a></li>"
-    "<li><a href=\"/db\">db site</a></li>"
     "<li><a href=\"/cubing\">cubing site</a></li>"
     "<li><a href=\"/trans\">transport site</a></li>"
     "<li><a href=\"/blog\">blog site</a></li>"
