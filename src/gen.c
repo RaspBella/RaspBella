@@ -38,6 +38,7 @@ int main(void) {
     "<li><a href=\"/blog\">blog site</a></li>"
     "</ul>"
     "<div class=\"content\">"
+    "<p><a href=\"https://github.com/RaspBella/RaspBella\">https://github.com/RaspBella/RaspBella</a></p>"
     "<p>Hi my name is %s",
     me.name
   );
